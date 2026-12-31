@@ -67,6 +67,10 @@ body {
     display: flex;
     color: rgb(34, 70, 70);
     text-align: center;
+    gap: 20px;
+    text-align: center;
+    padding-left: 40px;
+
 }
 
 .sempre1 {
@@ -112,11 +116,31 @@ body {
 }
 
 .imagems2 {
-    color: aqua;
-    display: block;
-    margin: auto;
     display: flex;
-    gap: 50px;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.produto {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.produto img {
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+.produto .descriçao1
+.produto .descriçao2
+.produto .descriçao3 {
+    flex: 1;
+}
+
+.descriçao1 {
+    flex: 1;
 }
 
 .textos-buttons {
@@ -160,4 +184,24 @@ body {
     font-weight: bold;
     display: block;
     margin: auto;
+}
+
+.ajudantes {
+    padding-left: 10px;
+}
+
+.davidev {
+    padding-left: 8px;
+}
+
+.entrega {
+    text-align: center;
+}
+
+.mb {
+    text-align: center;
+}
+
+.mdq {
+    text-align: center;
 }
